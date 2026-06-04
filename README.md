@@ -119,7 +119,7 @@ Data Science Undergraduate | SLIIT
 
 LinkedIn: *www.linkedin.com/in/thevindu-hansaja*
 
-GitHub: *(Add your GitHub Profile Link)*
+GitHub: *https://github.com/ThevinduDha*
 
 ---
 ⭐ If you found this project useful, consider giving it a star!
